@@ -50,6 +50,8 @@ Java, Swing, JDBC (PreparedStatement), MySQL
 
 !\[Cancel](cancel.png)
 
+![Validation](validation.png)
+
 
 
 \## Note
